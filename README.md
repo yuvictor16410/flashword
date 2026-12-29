@@ -4,13 +4,13 @@ Flashword is a flashcard app for Mac that teaches English vocabulary for the UCA
 
 **[Download the newest version](https://github.com/yuvictor16410/flashword/releases/latest/download/Flashword.zip)**
 
-![Flashword's flashcards, Practise screen and a reading passage](images/screenshots.png)
+![Flashword's Today screen, a flashcard, Practise and Word lists](images/screenshots.png)
 
 ## What it does
 
 - **1,610 words:** 500 chosen for the UCAT, 1,050 for the SAT and GRE, and 60 sample words, sorted by topic.
 - **Spaced repetition:** words come back for review after 1, 3, 7, 14, 30 and 60 days.
-- **Practise:** flashcards, multiple choice, completing a sentence and writing your own.
+- **Practise:** flashcards, spelling, multiple choice in both directions, completing a sentence and writing your own.
 - **Reading:** 24 short passages with questions. Click an underlined word to see its meaning.
 - **Tricky words:** words you keep getting wrong are collected for extra practice.
 - **Your own words:** import a list from PDF, EPUB (without copy protection), Word, Excel, CSV or text, or paste one in.
@@ -28,9 +28,11 @@ You need a Mac with Apple silicon (M1 or later).
 
 ## Update
 
-From version 1.7.0, Flashword tells you when a new version is out. To check yourself, open Menu in the app and choose **Check for updates**.
+From version 2.0.0, Flashword updates itself. When a new version is out, click **Update**, then **Update now**. The app downloads it, closes and opens again. To check yourself, open Settings and choose **Check for updates**.
 
-To install an update, quit Flashword, download the new zip, and replace the old app with the new one. Your words and progress are kept.
+If you have an older version, update by hand once: quit Flashword, download the new zip, and replace the old app with the new one.
+
+Your words and progress are kept either way.
 
 ## Credits
 
