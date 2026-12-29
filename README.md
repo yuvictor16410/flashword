@@ -34,6 +34,11 @@ If you have an older version, update by hand once: quit Flashword, download the 
 
 Your words and progress are kept either way.
 
+## Help and privacy
+
+- [Support](SUPPORT.md)
+- [Privacy policy](PRIVACY.md)
+
 ## Credits
 
 - English definitions: [WordNet](https://wordnet.princeton.edu/), Princeton University
