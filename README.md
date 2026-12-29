@@ -28,7 +28,7 @@ You need a Mac with Apple silicon (M1 or later).
 
 ## Update
 
-From version 2.0.0, Flashword updates itself. When a new version is out, click **Update**, then **Update now**. The app downloads it, closes and opens again. To check yourself, open Settings and choose **Check for updates**.
+From version 2.0.1, Flashword updates itself. When a new version is out, click **Update**, then **Update now**. The app downloads it, closes and opens again. To check yourself, open Settings and choose **Check for updates**.
 
 If you have an older version, update by hand once: quit Flashword, download the new zip, and replace the old app with the new one.
 
